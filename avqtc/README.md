@@ -1,6 +1,6 @@
 # Minimal reproduction files
 
-Supplementary code and data for Liu, Huan-Yu, et al. "Simulation of Lindbladian dynamics via adaptive variational quantum trajectory compression." arXiv preprint [arXiv:2607.09051](https://arxiv.org/abs/2607.09051) (2026).
+Supplementary code and data for Liu, Huan-Yu, et al. "Depth-reduced quantum simulation of Lindbladian dynamics via adaptive variational quantum trajectory compression." Quantum Science and Technology 11(4), 0450d5 (2026). [DOI: 10.1088/2058-9565/aebe64](https://doi.org/10.1088/2058-9565/aebe64).
 
 Run each script from its example directory, or run `python reproduce.py` from this directory to redraw all thirteen figures. Install the Python dependencies with `python -m pip install -r requirements.txt`. Plotting uses NumPy, SciPy, Matplotlib and `scienceplots`; recomputing the reference dynamics additionally uses QuTiP. A LaTeX installation with `dvipng` and `newtx` reproduces the original typography; otherwise, the plots use Matplotlib's mathtext. CuPy is required for the twelve-qubit GPU recomputation and optional for the other examples.
 

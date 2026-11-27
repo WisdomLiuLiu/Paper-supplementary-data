@@ -5,4 +5,4 @@ This repository contains supplementary code and data for multiple papers. Each p
 ## Papers
 
 - [Liu, Huan-Yu, et al. "Variational quantum simulation of many-body dissipative dynamics on a superconducting quantum processor." arXiv preprint arXiv:2510.20118 (2025).](vqlchs/)
-- [Liu, Huan-Yu, et al. "Simulation of Lindbladian dynamics via adaptive variational quantum trajectory compression." arXiv preprint arXiv:2607.09051 (2026).](avqtc/)
+- [Liu, Huan-Yu, et al. "Depth-reduced quantum simulation of Lindbladian dynamics via adaptive variational quantum trajectory compression." Quantum Science and Technology 11(4), 0450d5 (2026).](avqtc/) [DOI: 10.1088/2058-9565/aebe64](https://doi.org/10.1088/2058-9565/aebe64).
